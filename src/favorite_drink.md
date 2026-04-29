@@ -1,3 +1,3 @@
 # favorite food
 
-ichi0goore
+ichi0gooreA!
