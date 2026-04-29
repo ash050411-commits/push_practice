@@ -1,0 +1,61 @@
+[33mcommit cacaf9b333431fbecf1569f20efc18ecbe89f884[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Merge: 5918e64 fc87678
+Author: ash050411-commits <ash050411@gmail.com>
+Date:   Wed Apr 29 19:31:26 2026 +0900
+
+    Merge branch 'branch-b'
+
+[33mcommit 5918e64ae9a82dfb3a605e296786d741f28699c3[m
+Author: ash050411-commits <ash050411@gmail.com>
+Date:   Wed Apr 29 19:31:09 2026 +0900
+
+    commit on main
+
+[33mcommit fc87678f08b15dcdd72c9d6d2d92809d4d4e0306[m[33m ([m[1;32mbranch-b[m[33m)[m
+Author: ash050411-commits <ash050411@gmail.com>
+Date:   Wed Apr 29 19:30:48 2026 +0900
+
+    commit on branch-a
+
+[33mcommit 6d09fcf1711a5d7048e0826d2067011068eaac57[m
+Author: ash050411-commits <ash050411@gmail.com>
+Date:   Wed Apr 29 19:29:51 2026 +0900
+
+    second commit
+
+[33mcommit 84d39020eba2d6433b019e6eab12c33273759826[m
+Merge: 53795c2 d17b827
+Author: ash050411-commits <ash050411@gmail.com>
+Date:   Wed Apr 29 19:25:57 2026 +0900
+
+    Merge branch 'branch-a'
+
+[33mcommit 53795c230c81b42ab831cbbbc79205770a704c8d[m
+Author: ash050411-commits <ash050411@gmail.com>
+Date:   Wed Apr 29 19:21:03 2026 +0900
+
+    commit on main
+
+[33mcommit d17b82747a739a39e41e1bb4cbf730fda6dafcd2[m[33m ([m[1;32mbranch-a[m[33m)[m
+Author: ash050411-commits <ash050411@gmail.com>
+Date:   Wed Apr 29 19:14:38 2026 +0900
+
+    commit on branch-a
+
+[33mcommit 41af68806a132c836a2f9852152220244b8a2c3a[m
+Author: ash050411-commits <ash050411@gmail.com>
+Date:   Wed Apr 29 18:57:07 2026 +0900
+
+    second commit
+
+[33mcommit 822d57cca4ac048557c7c3aca978cea0f1acaed9[m
+Author: ash050411-commits <ash050411@gmail.com>
+Date:   Fri Apr 24 18:09:42 2026 +0900
+
+    fix my favorite food
+
+[33mcommit 673e9460540d4a8860a6a4595afa18d5828d4167[m
+Author: ash050411-commits <ash050411@gmail.com>
+Date:   Fri Apr 24 18:03:48 2026 +0900
+
+    initial commit
